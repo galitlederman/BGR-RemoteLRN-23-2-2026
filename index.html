@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>תרגיל למידה מרחוק - בן גוריון</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #27ae60;
+            --bg: #f4f7f6;
+            --white: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .container { padding: 15px; max-width: 800px; margin: auto; }
+        
+        .instructions {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            border-right: 6px solid var(--accent);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .layer-tabs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .layer-btn {
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            background: var(--primary);
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .layer-btn.active { background: var(--accent); }
+
+        .table-container {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            display: none; /* מוסתר כברירת מחדל */
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: right;
+        }
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+        }
+        th { background: #f8f9fa; color: var(--primary); }
+        .highlight-time { font-weight: bold; color: #e67e22; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>קריית חינוך בן גוריון</h1>
+    <h3>תרגיל למידה מרחוק - 23.2.2026</h3>
+</header>
+
+<div class="container">
+    
+    <div class="instructions">
+        <h2>הנחיות למורה בכיתה:</h2>
+        <ol>
+            <li>נא הנחה את התלמידים להיכנס ל<strong>משו"ב</strong>.</li>
+            <li>עליהם לפתוח הודעה מ<strong>נתנאל ירקוני</strong> שנושאה: "תרגיל למידה מרחוק".</li>
+            <li>בתוך ההודעה יחכה <strong>קישור לזום</strong>. עליהם ללחוץ ולהתחבר.</li>
+            <li>בזום יופיע קישור ל<strong>שאלון קצר</strong>.</li>
+            <li>ברגע שנכנסו לקישור - עליהם <strong>לצאת מהזום</strong>, לענות ולשלוח.</li>
+        </ol>
+    </div>
+
+    <h3 style="text-align:center;">בחרו שכבה לצפייה בשיבוץ:</h3>
+    <div class="layer-tabs">
+        <button class="layer-btn" onclick="openLayer('z', this)">ז'</button>
+        <button class="layer-btn" onclick="openLayer('h', this)">ח'</button>
+        <button class="layer-btn" onclick="openLayer('t', this)">ט'</button>
+        <button class="layer-btn" onclick="openLayer('y', this)">י'</button>
+        <button class="layer-btn" onclick="openLayer('ya', this)">י"א</button>
+        <button class="layer-btn" onclick="openLayer('yb', this)">י"ב</button>
+    </div>
+
+    <div id="z" class="table-container">
+        <table>
+            <tr><th>כיתה</th><th>שעת מערכת</th><th>מורה</th></tr>
+            <tr><td>ז1</td><td class="highlight-time">4</td><td>חי פרנס</td></tr>
+            <tr><td>ז2</td><td class="highlight-time">4</td><td>דניאל גולן</td></tr>
+            <tr><td>ז3</td><td class="highlight-time">4</td><td>מיכל ברקוביץ</td></tr>
+            <tr><td>ז4</td><td class="highlight-time">4</td><td>ניר גלפז</td></tr>
+            <tr><td>ז6</td><td class="highlight-time">4</td><td>מייסא חאטר</td></tr>
+            <tr><td>ז7</td><td class="highlight-time">4</td><td>דניאלה מרקו</td></tr>
+            <tr><td>ז8</td><td class="highlight-time">4</td><td>סתיו ברקוביץ</td></tr>
+        </table>
+    </div>
+
+    <div id="h" class="table-container">
+        <table>
+            <tr><th>כיתה</th><th>שעת מערכת</th><th>מורה</th></tr>
+            <tr><td>ח1</td><td class="highlight-time">2</td><td>רון שולמן</td></tr>
+            <tr><td>ח2</td><td class="highlight-time">2</td><td>דורית פרידמן</td></tr>
+            <tr><td>ח3</td><td class="highlight-time">4</td><td>מיטב ברכה</td></tr>
+            <tr><td>ח4</td><td class="highlight-time">2</td><td>ניר גלפז</td></tr>
+            <tr><td>ח6</td><td class="highlight-time">2</td><td>הדס סרוסי</td></tr>
+            <tr><td>ח7</td><td class="highlight-time">6</td><td>ניר גלפז</td></tr>
+            <tr><td>ח8</td><td class="highlight-time">2</td><td>מורן צפר</td></tr>
+            <tr><td>ח9</td><td class="highlight-time">2</td><td>דניאל גולן</td></tr>
+        </table>
+    </div>
+
+    <div id="t" class="table-container">
+        <table>
+            <tr><th>כיתה</th><th>שעת מערכת</th><th>מורה</th></tr>
+            <tr><td>ט1</td><td class="highlight-time">2</td><td>ענבל ראובני</td></tr>
+            <tr><td>ט2</td><td class="highlight-time">2</td><td>מיטב ברכה</td></tr>
+            <tr><td>ט3</td><td class="highlight-time">2</td><td>איתן זיו</td></tr>
+            <tr><td>ט4</td><td class="highlight-time">2</td><td>סתיו ברקוביץ</td></tr>
+            <tr><td>ט6</td><td class="highlight-time">2</td><td>מורן צפר</td></tr>
+            <tr><td>ט7</td><td class="highlight-time">5</td><td>ליאה ינקילוב</td></tr>
+            <tr><td>ט8</td><td class="highlight-time">2</td><td>רותי גבעתי</td></tr>
+        </table>
+    </div>
+
+    <div id="y" class="table-container">
+        <table>
+            <tr><th>כיתה</th><th>שעת מערכת</th><th>מורה</th></tr>
+            <tr><td>י1</td><td class="highlight-time">8</td><td>שחף לוי סביר</td></tr>
+            <tr><td>י2</td><td class="highlight-time">2</td><td>ניצן רום</td></tr>
+            <tr><td>י3</td><td class="highlight-time">8</td><td>אסף אייזנברג</td></tr>
+            <tr><td>י4</td><td class="highlight-time">2</td><td>נתלי אדרוקי ומורן בוסקילה</td></tr>
+            <tr><td>י6</td><td class="highlight-time">8</td><td>דפנה סמולסקי</td></tr>
+            <tr><td>י7</td><td class="highlight-time">8</td><td>חי פרנס</td></tr>
+            <tr><td>י8</td><td class="highlight-time">8</td><td>נילי בן צבי</td></tr>
+            <tr><td>י9</td><td class="highlight-time">8</td><td>גלית לדרמן</td></tr>
+            <tr><td>י10</td><td class="highlight-time">8</td><td>רפי קוזאק</td></tr>
+        </table>
+    </div>
+
+    <div id="ya" class="table-container">
+        <table>
+            <tr><th>כיתה</th><th>שעת מערכת</th><th>מורה</th></tr>
+            <tr><td>יא1</td><td class="highlight-time">7</td><td>שרית כהן</td></tr>
+            <tr><td>יא2</td><td class="highlight-time">7</td><td>דנה עזר</td></tr>
+            <tr><td>יא3</td><td class="highlight-time">7</td><td>גלעד שניאור ברנע</td></tr>
+            <tr><td>יא4</td><td class="highlight-time">7</td><td>עירית גרינברג ולבנה לחמן</td></tr>
+            <tr><td>יא6</td><td class="highlight-time">7</td><td>שרית שבירו</td></tr>
+            <tr><td>יא7</td><td class="highlight-time">7</td><td>שאול ירדני</td></tr>
+            <tr><td>יא8</td><td class="highlight-time">7</td><td>אתי ברוכיס</td></tr>
+            <tr><td>יא9</td><td class="highlight-time">7</td><td>שרון גנון</td></tr>
+        </table>
+    </div>
+
+    <div id="yb" class="table-container">
+        <table>
+            <tr><th>כיתה</th><th>שעת מערכת</th><th>מורה</th></tr>
+            <tr><td>יב1</td><td class="highlight-time">2</td><td>אלון קרטגינר</td></tr>
+            <tr><td>יב2</td><td class="highlight-time">3</td><td>שריתי שבילי</td></tr>
+            <tr><td>יב3</td><td class="highlight-time">3</td><td>דיקלה צימרמן</td></tr>
+            <tr><td>יב4</td><td class="highlight-time">2</td><td>דלית אלמסל</td></tr>
+            <tr><td>יב6</td><td class="highlight-time">3</td><td>יעל מנין</td></tr>
+            <tr><td>יב7</td><td class="highlight-time">3</td><td>נילי בן צבי</td></tr>
+            <tr><td>יב8</td><td class="highlight-time">2</td><td>רן אדם</td></tr>
+            <tr><td>יב9</td><td class="highlight-time">3</td><td>לינה מכלוף</td></tr>
+            <tr><td>יב10</td><td class="highlight-time">3</td><td>דנה עזר</td></tr>
+        </table>
+    </div>
+
+</div>
+
+<script>
+    function openLayer(layerId, btn) {
+        // הסתרת כל הטבלאות
+        const tables = document.getElementsByClassName("table-container");
+        for (let i = 0; i < tables.length; i++) {
+            tables[i].style.display = "none";
+        }
+        
+        // הסרת עיצוב כפתור פעיל
+        const btns = document.getElementsByClassName("layer-btn");
+        for (let i = 0; i < btns.length; i++) {
+            btns[i].classList.remove("active");
+        }
+        
+        // הצגת הטבלה ולחיצה על הכפתור
+        document.getElementById(layerId).style.display = "block";
+        btn.classList.add("active");
+    }
+</script>
+
+</body>
+</html>
